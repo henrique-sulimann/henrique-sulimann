@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 368" width="846" height="368" role="img" aria-labelledby="t d">
+<title id="t">How a change reaches Google Cloud</title>
+<desc id="d">Four kinds of change and how each reaches Google Cloud. Services: GitHub Actions, Argo CD, GKE. App infrastructure: GitHub Actions, Argo CD with Config Connector, then databases, Redis and queues. Frontends: GitHub Actions, then a storage bucket behind a load balancer and CDN. Foundations: Terraform applied by Atlantis from the pull request, then projects, VPC, GKE and DNS. OpenTelemetry, Google Cloud Observability and Sentry watch all of it.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1F2328}
+.name{font-size:52px;font-weight:750;letter-spacing:-1.8px}
+.role{font-size:17px;font-weight:600}
+.lead{font-size:15px;fill:#59636E}
+.label{font-size:13px;font-weight:600}
+.tight{font-size:12px;font-weight:600}
+.small{font-size:12px;fill:#59636E}
+.stage{font-size:13px;fill:#59636E}
+.slab{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:12px;fill:#59636E;letter-spacing:.4px}
+.hero{font-size:46px;font-weight:700;letter-spacing:-1.4px}
+.value{font-size:18px;font-weight:650;font-variant-numeric:tabular-nums}
+.packet{fill:none;stroke:#B87A00;stroke-width:3.5;animation:move linear infinite}
+.pulse{animation:pulse 4.5s ease-in-out infinite}
+@keyframes move{from{stroke-dashoffset:12px}to{stroke-dashoffset:var(--end)}}
+@keyframes pulse{0%,70%,100%{opacity:0}20%,45%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.packet{animation:none;stroke-dashoffset:var(--rest)}.pulse{animation:none;opacity:0}}
+</style>
+<text x="1.0" y="14.0" class="stage" text-anchor="start">You push</text>
+<text x="229.6" y="14.0" class="stage" text-anchor="start">The pipeline runs</text>
+<text x="458.2" y="14.0" class="stage" text-anchor="start">Git is the source of truth</text>
+<text x="686.8" y="14.0" class="stage" text-anchor="start">It runs on Google Cloud</text>
+<path d="M159.0 59.0L229.6 59.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M159.0 59.0L229.6 59.0" class="packet" style="stroke-dasharray:8 87;--end:-75px;--rest:-35px;animation-duration:2.1s;animation-delay:-0.0s"/>
+<path d="M159.0 125.0L229.6 125.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M159.0 125.0L229.6 125.0" class="packet" style="stroke-dasharray:8 87;--end:-75px;--rest:-35px;animation-duration:2.2s;animation-delay:-0.7s"/>
+<path d="M159.0 191.0L229.6 191.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M159.0 191.0L229.6 191.0" class="packet" style="stroke-dasharray:8 87;--end:-75px;--rest:-35px;animation-duration:2.5s;animation-delay:-1.4s"/>
+<path d="M159.0 257.0L229.6 257.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M159.0 257.0L229.6 257.0" class="packet" style="stroke-dasharray:8 87;--end:-75px;--rest:-35px;animation-duration:2.7s;animation-delay:-2.1s"/>
+<path d="M387.6 59.0L458.2 59.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M387.6 59.0L458.2 59.0" class="packet" style="stroke-dasharray:8 87;--end:-75px;--rest:-35px;animation-duration:2.1s;animation-delay:-2.8s"/>
+<path d="M387.6 125.0L458.2 125.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M387.6 125.0L458.2 125.0" class="packet" style="stroke-dasharray:8 87;--end:-75px;--rest:-35px;animation-duration:2.2s;animation-delay:-3.5s"/>
+<path d="M387.6 191.0L686.8 191.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M387.6 191.0L686.8 191.0" class="packet" style="stroke-dasharray:8 315;--end:-303px;--rest:-150px;animation-duration:9.6s;animation-delay:-4.2s"/>
+<path d="M616.2 59.0L686.8 59.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M616.2 59.0L686.8 59.0" class="packet" style="stroke-dasharray:8 87;--end:-75px;--rest:-35px;animation-duration:2.1s;animation-delay:-4.9s"/>
+<path d="M616.2 125.0L686.8 125.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M616.2 125.0L686.8 125.0" class="packet" style="stroke-dasharray:8 87;--end:-75px;--rest:-35px;animation-duration:2.2s;animation-delay:-5.6s"/>
+<path d="M387.6 257.0L686.8 257.0" stroke="#C3CCD6" stroke-width="2" fill="none"/>
+<path d="M387.6 257.0L686.8 257.0" class="packet" style="stroke-dasharray:8 315;--end:-303px;--rest:-150px;animation-duration:10.6s;animation-delay:-6.3s"/>
+<rect x="1.0" y="34.0" width="158.0" height="50.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<text x="15.0" y="56.0" class="label" text-anchor="start">Service</text>
+<text x="15.0" y="73.0" class="small" text-anchor="start">code, Helm values</text>
+<rect x="1.0" y="100.0" width="158.0" height="50.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<text x="15.0" y="122.0" class="label" text-anchor="start">App infra</text>
+<text x="15.0" y="139.0" class="small" text-anchor="start">YAML, same repo</text>
+<rect x="1.0" y="166.0" width="158.0" height="50.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<text x="15.0" y="188.0" class="label" text-anchor="start">Frontend</text>
+<text x="15.0" y="205.0" class="small" text-anchor="start">SPA bundle</text>
+<rect x="1.0" y="232.0" width="158.0" height="50.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<text x="15.0" y="254.0" class="label" text-anchor="start">Foundation</text>
+<text x="15.0" y="271.0" class="small" text-anchor="start">Terraform module</text>
+<rect x="229.6" y="34.0" width="158.0" height="182.0" rx="6.0" fill="#EEF2F6" stroke="#8D9BAA"/>
+<text x="243.6" y="122.0" class="label" text-anchor="start">GitHub Actions</text>
+<text x="243.6" y="139.0" class="small" text-anchor="start">custom actions</text>
+<rect x="229.6" y="232.0" width="158.0" height="50.0" rx="6.0" fill="#EEF2F6" stroke="#8D9BAA"/>
+<text x="243.6" y="254.0" class="label" text-anchor="start">Atlantis</text>
+<text x="243.6" y="271.0" class="small" text-anchor="start">plan, apply on PR</text>
+<rect x="458.2" y="34.0" width="158.0" height="116.0" rx="6.0" fill="#EEF2F6" stroke="#8D9BAA"/>
+<text x="472.2" y="89.0" class="label" text-anchor="start">Argo CD</text>
+<text x="472.2" y="106.0" class="small" text-anchor="start">Helm, GitOps sync</text>
+<rect x="686.8" y="34.0" width="158.0" height="50.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<text x="700.8" y="56.0" class="label" text-anchor="start">GKE</text>
+<text x="700.8" y="73.0" class="small" text-anchor="start">microservices</text>
+<rect x="686.8" y="100.0" width="158.0" height="50.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<text x="700.8" y="122.0" class="label" text-anchor="start">Data services</text>
+<text x="700.8" y="139.0" class="small" text-anchor="start">SQL, Redis, queues</text>
+<rect x="686.8" y="166.0" width="158.0" height="50.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<text x="700.8" y="188.0" class="label" text-anchor="start">Cloud CDN</text>
+<text x="700.8" y="205.0" class="small" text-anchor="start">bucket, balancer</text>
+<rect x="686.8" y="232.0" width="158.0" height="50.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<text x="700.8" y="254.0" class="label" text-anchor="start">Landing zone</text>
+<text x="700.8" y="271.0" class="small" text-anchor="start">projects, VPC, DNS</text>
+<rect x="1.0" y="302.0" width="844.0" height="44.0" rx="6.0" fill="none" stroke="#C3CCD6"/>
+<circle cx="19.0" cy="324.0" r="4" fill="#B87A00"/>
+<text x="33.0" y="328.5" class="small" text-anchor="start">Watched end to end: OpenTelemetry, Google Cloud Observability, Sentry for frontends</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 526" width="420" height="526" role="img" aria-labelledby="t d">
+<title id="t">GitHub activity</title>
+<desc id="d">3,877 contributions in the last 12 months, 225 active days, longest streak 14 days, 7,035 contributions since 2016. Busiest week: 582 contributions, week of August 2, 2026.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1F2328}
+.name{font-size:52px;font-weight:750;letter-spacing:-1.8px}
+.role{font-size:17px;font-weight:600}
+.lead{font-size:15px;fill:#59636E}
+.label{font-size:13px;font-weight:600}
+.tight{font-size:12px;font-weight:600}
+.small{font-size:12px;fill:#59636E}
+.stage{font-size:13px;fill:#59636E}
+.slab{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:12px;fill:#59636E;letter-spacing:.4px}
+.hero{font-size:46px;font-weight:700;letter-spacing:-1.4px}
+.value{font-size:18px;font-weight:650;font-variant-numeric:tabular-nums}
+.packet{fill:none;stroke:#B87A00;stroke-width:3.5;animation:move linear infinite}
+.pulse{animation:pulse 4.5s ease-in-out infinite}
+@keyframes move{from{stroke-dashoffset:12px}to{stroke-dashoffset:var(--end)}}
+@keyframes pulse{0%,70%,100%{opacity:0}20%,45%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.packet{animation:none;stroke-dashoffset:var(--rest)}.pulse{animation:none;opacity:0}}
+</style>
+<text x="0.0" y="40.0" class="hero" text-anchor="start">3,877</text>
+<text x="1.0" y="64.0" class="lead" text-anchor="start">contributions in the last 12 months</text>
+<path d="M1.0 220.0v-0.8q0 -0.8 0.8 -0.8h4.4q0.8 0 0.8 0.8v0.8z" fill="#8796A6"/>
+<text x="1.0" y="238.0" class="small" text-anchor="start">Dec</text>
+<path d="M8.9 220.0v-0.8q0 -0.8 0.8 -0.8h4.4q0.8 0 0.8 0.8v0.8z" fill="#8796A6"/>
+<path d="M16.8 220.0v-5.8q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v5.8z" fill="#8796A6"/>
+<path d="M24.7 220.0v-0.8q0 -0.8 0.8 -0.8h4.4q0.8 0 0.8 0.8v0.8z" fill="#8796A6"/>
+<path d="M32.5 220.0v-4.6q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v4.6z" fill="#8796A6"/>
+<path d="M40.4 220.0v-20.7q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v20.7z" fill="#8796A6"/>
+<path d="M48.3 220.0v-5.4q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v5.4z" fill="#8796A6"/>
+<text x="48.3" y="238.0" class="small" text-anchor="start">Feb</text>
+<path d="M56.2 220.0v-5.4q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v5.4z" fill="#8796A6"/>
+<path d="M64.1 220.0v-2.1q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v2.1z" fill="#8796A6"/>
+<path d="M72.0 220.0v-4.0q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v4.0z" fill="#8796A6"/>
+<path d="M79.9 220.0v-4.2q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v4.2z" fill="#8796A6"/>
+<path d="M87.8 220.0v-1.2q0 -1.2 1.2 -1.2h3.4q1.2 0 1.2 1.2v1.2z" fill="#8796A6"/>
+<path d="M95.6 220.0v-4.4q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v4.4z" fill="#8796A6"/>
+<path d="M103.5 220.0v-2.3q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v2.3z" fill="#8796A6"/>
+<path d="M111.4 220.0v-0.8q0 -0.8 0.8 -0.8h4.4q0.8 0 0.8 0.8v0.8z" fill="#8796A6"/>
+<path d="M119.3 220.0v-2.3q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v2.3z" fill="#8796A6"/>
+<text x="119.3" y="238.0" class="small" text-anchor="start">Apr</text>
+<path d="M127.2 220.0v-1.8q0 -1.8 1.8 -1.8h2.4q1.8 0 1.8 1.8v1.8z" fill="#8796A6"/>
+<path d="M135.1 220.0v-0.8q0 -0.8 0.8 -0.8h4.4q0.8 0 0.8 0.8v0.8z" fill="#8796A6"/>
+<path d="M143.0 220.0v-1.4q0 -1.4 1.4 -1.4h3.0q1.4 0 1.4 1.4v1.4z" fill="#8796A6"/>
+<path d="M150.8 220.0v-3.4q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v3.4z" fill="#8796A6"/>
+<path d="M158.7 220.0v-0.8q0 -0.8 0.8 -0.8h4.4q0.8 0 0.8 0.8v0.8z" fill="#8796A6"/>
+<path d="M166.6 220.0v-1.9q0 -1.9 1.9 -1.9h2.2q1.9 0 1.9 1.9v1.9z" fill="#8796A6"/>
+<path d="M174.5 220.0v-4.6q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v4.6z" fill="#8796A6"/>
+<path d="M182.4 220.0v-4.4q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v4.4z" fill="#8796A6"/>
+<path d="M190.3 220.0v-3.6q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v3.6z" fill="#8796A6"/>
+<text x="190.3" y="238.0" class="small" text-anchor="start">Jun</text>
+<path d="M198.2 220.0v-1.2q0 -1.2 1.2 -1.2h3.4q1.2 0 1.2 1.2v1.2z" fill="#8796A6"/>
+<path d="M206.1 220.0v-5.0q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v5.0z" fill="#8796A6"/>
+<path d="M213.9 220.0v-1.0q0 -1.0 1.0 -1.0h3.8q1.0 0 1.0 1.0v1.0z" fill="#8796A6"/>
+<path d="M221.8 220.0v-8.1q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v8.1z" fill="#8796A6"/>
+<path d="M229.7 220.0v-1.4q0 -1.4 1.4 -1.4h3.0q1.4 0 1.4 1.4v1.4z" fill="#8796A6"/>
+<path d="M237.6 220.0v-6.0q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v6.0z" fill="#8796A6"/>
+<path d="M245.5 220.0v-55.7q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v55.7z" fill="#8796A6"/>
+<path d="M253.4 220.0v-118.0q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v118.0z" fill="#B87A00"/>
+<text x="253.4" y="238.0" class="small" text-anchor="start">Aug</text>
+<path d="M261.3 220.0v-57.4q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v57.4z" fill="#8796A6"/>
+<path d="M269.2 220.0v-13.1q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v13.1z" fill="#8796A6"/>
+<path d="M277.0 220.0v-39.6q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v39.6z" fill="#8796A6"/>
+<path d="M284.9 220.0v-26.7q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v26.7z" fill="#8796A6"/>
+<path d="M292.8 220.0v-29.1q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v29.1z" fill="#8796A6"/>
+<path d="M300.7 220.0v-17.6q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v17.6z" fill="#8796A6"/>
+<path d="M308.6 220.0v-13.3q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v13.3z" fill="#8796A6"/>
+<path d="M316.5 220.0v-9.3q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v9.3z" fill="#8796A6"/>
+<path d="M324.4 220.0v-20.7q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v20.7z" fill="#8796A6"/>
+<text x="324.4" y="238.0" class="small" text-anchor="start">Oct</text>
+<path d="M332.2 220.0v-19.4q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v19.4z" fill="#8796A6"/>
+<path d="M340.1 220.0v-14.7q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v14.7z" fill="#8796A6"/>
+<path d="M348.0 220.0v-9.1q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v9.1z" fill="#8796A6"/>
+<path d="M355.9 220.0v-11.2q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v11.2z" fill="#8796A6"/>
+<path d="M363.8 220.0v-10.8q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v10.8z" fill="#8796A6"/>
+<path d="M371.7 220.0v-9.1q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v9.1z" fill="#8796A6"/>
+<path d="M379.6 220.0v-11.6q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v11.6z" fill="#8796A6"/>
+<path d="M387.5 220.0v-42.5q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v42.5z" fill="#8796A6"/>
+<path d="M395.3 220.0v-23.6q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v23.6z" fill="#8796A6"/>
+<path d="M403.2 220.0v-21.1q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v21.1z" fill="#8796A6"/>
+<path d="M411.1 220.0v-24.6q0 -2.0 2.0 -2.0h1.9q2.0 0 2.0 2.0v24.6z" fill="#8796A6"/>
+<path d="M1.0 220.5L417.0 220.5" stroke="#C3CCD6" fill="none"/>
+<text x="246.4" y="110.0" class="small" text-anchor="end">582 in the week of Aug 2</text>
+<text x="1.0" y="292.0" class="stage" text-anchor="start">Active days</text>
+<text x="419.0" y="293.0" class="value" text-anchor="end">225</text>
+<path d="M1.0 306.0L419.0 306.0" stroke="#C3CCD6" fill="none"/>
+<text x="1.0" y="329.0" class="stage" text-anchor="start">Longest streak</text>
+<text x="419.0" y="330.0" class="value" text-anchor="end">14 days</text>
+<path d="M1.0 343.0L419.0 343.0" stroke="#C3CCD6" fill="none"/>
+<text x="1.0" y="366.0" class="stage" text-anchor="start">Contributions since 2016</text>
+<text x="419.0" y="367.0" class="value" text-anchor="end">7,035</text>
+<path d="M1.0 380.0L419.0 380.0" stroke="#C3CCD6" fill="none"/>
+<text x="1.0" y="403.0" class="stage" text-anchor="start">Public repositories by main language</text>
+<text x="1.0" y="426.0" class="small" text-anchor="start">HCL</text>
+<path d="M83.0 416.5h307.0q3 0 3 3v4q0 3 -3 3h-307.0z" fill="#8796A6"/>
+<text x="400.0" y="426.0" class="small" text-anchor="start">8</text>
+<text x="1.0" y="447.0" class="small" text-anchor="start">Go</text>
+<path d="M83.0 437.5h190.8q3 0 3 3v4q0 3 -3 3h-190.8z" fill="#8796A6"/>
+<text x="283.8" y="447.0" class="small" text-anchor="start">5</text>
+<text x="1.0" y="468.0" class="small" text-anchor="start">TypeScript</text>
+<path d="M83.0 458.5h152.0q3 0 3 3v4q0 3 -3 3h-152.0z" fill="#8796A6"/>
+<text x="245.0" y="468.0" class="small" text-anchor="start">4</text>
+<text x="1.0" y="489.0" class="small" text-anchor="start">Other</text>
+<path d="M83.0 479.5h113.2q3 0 3 3v4q0 3 -3 3h-113.2z" fill="#8796A6"/>
+<text x="206.2" y="489.0" class="small" text-anchor="start">3</text>
+<text x="1.0" y="518.0" class="small" text-anchor="start">Updated December 22, 2026</text>
+</svg>

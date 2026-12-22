@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 424" width="420" height="424" role="img" aria-labelledby="t d">
+<title id="t">How a change reaches Google Cloud</title>
+<desc id="d">Four kinds of change and how each reaches Google Cloud. Services: GitHub Actions, Argo CD, GKE. App infrastructure: GitHub Actions, Argo CD with Config Connector, then databases, Redis and queues. Frontends: GitHub Actions, then a storage bucket behind a load balancer and CDN. Foundations: Terraform applied by Atlantis from the pull request, then projects, VPC, GKE and DNS. OpenTelemetry, Google Cloud Observability and Sentry watch all of it.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#E6EDF3}
+.name{font-size:52px;font-weight:750;letter-spacing:-1.8px}
+.role{font-size:17px;font-weight:600}
+.lead{font-size:15px;fill:#A3AEBB}
+.label{font-size:13px;font-weight:600}
+.tight{font-size:12px;font-weight:600}
+.small{font-size:12px;fill:#A3AEBB}
+.stage{font-size:13px;fill:#A3AEBB}
+.slab{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:12px;fill:#A3AEBB;letter-spacing:.4px}
+.hero{font-size:46px;font-weight:700;letter-spacing:-1.4px}
+.value{font-size:18px;font-weight:650;font-variant-numeric:tabular-nums}
+.packet{fill:none;stroke:#FFC53D;stroke-width:3.5;animation:move linear infinite}
+.pulse{animation:pulse 4.5s ease-in-out infinite}
+@keyframes move{from{stroke-dashoffset:12px}to{stroke-dashoffset:var(--end)}}
+@keyframes pulse{0%,70%,100%{opacity:0}20%,45%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.packet{animation:none;stroke-dashoffset:var(--rest)}.pulse{animation:none;opacity:0}}
+</style>
+<path d="M51.0 57.0L51.0 93.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M51.0 57.0L51.0 93.0" class="packet" style="stroke-dasharray:8 52;--end:-40px;--rest:-18px;animation-duration:1.7s;animation-delay:-0.0s"/>
+<path d="M157.0 57.0L157.0 93.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M157.0 57.0L157.0 93.0" class="packet" style="stroke-dasharray:8 52;--end:-40px;--rest:-18px;animation-duration:1.8s;animation-delay:-0.7s"/>
+<path d="M263.0 57.0L263.0 93.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M263.0 57.0L263.0 93.0" class="packet" style="stroke-dasharray:8 52;--end:-40px;--rest:-18px;animation-duration:2.0s;animation-delay:-1.4s"/>
+<path d="M369.0 57.0L369.0 93.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M369.0 57.0L369.0 93.0" class="packet" style="stroke-dasharray:8 52;--end:-40px;--rest:-18px;animation-duration:2.2s;animation-delay:-2.1s"/>
+<path d="M51.0 149.0L51.0 185.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M51.0 149.0L51.0 185.0" class="packet" style="stroke-dasharray:8 52;--end:-40px;--rest:-18px;animation-duration:1.7s;animation-delay:-2.8s"/>
+<path d="M157.0 149.0L157.0 185.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M157.0 149.0L157.0 185.0" class="packet" style="stroke-dasharray:8 52;--end:-40px;--rest:-18px;animation-duration:1.8s;animation-delay:-3.5s"/>
+<path d="M263.0 149.0L263.0 277.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M263.0 149.0L263.0 277.0" class="packet" style="stroke-dasharray:8 144;--end:-132px;--rest:-64px;animation-duration:6.2s;animation-delay:-4.2s"/>
+<path d="M51.0 241.0L51.0 277.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M51.0 241.0L51.0 277.0" class="packet" style="stroke-dasharray:8 52;--end:-40px;--rest:-18px;animation-duration:1.7s;animation-delay:-4.9s"/>
+<path d="M157.0 241.0L157.0 277.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M157.0 241.0L157.0 277.0" class="packet" style="stroke-dasharray:8 52;--end:-40px;--rest:-18px;animation-duration:1.8s;animation-delay:-5.6s"/>
+<path d="M369.0 149.0L369.0 277.0" stroke="#465262" stroke-width="2" fill="none"/>
+<path d="M369.0 149.0L369.0 277.0" class="packet" style="stroke-dasharray:8 144;--end:-132px;--rest:-64px;animation-duration:6.8s;animation-delay:-6.3s"/>
+<rect x="1.0" y="1.0" width="100.0" height="56.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="51.0" y="25.0" class="tight" text-anchor="middle">Service</text>
+<text x="51.0" y="41.0" class="small" text-anchor="middle">code, Helm</text>
+<rect x="107.0" y="1.0" width="100.0" height="56.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="157.0" y="18.0" class="tight" text-anchor="middle">App infra</text>
+<text x="157.0" y="34.0" class="small" text-anchor="middle">YAML, same</text>
+<text x="157.0" y="48.0" class="small" text-anchor="middle">repo</text>
+<rect x="213.0" y="1.0" width="100.0" height="56.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="263.0" y="25.0" class="tight" text-anchor="middle">Frontend</text>
+<text x="263.0" y="41.0" class="small" text-anchor="middle">SPA bundle</text>
+<rect x="319.0" y="1.0" width="100.0" height="56.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="369.0" y="25.0" class="tight" text-anchor="middle">Foundation</text>
+<text x="369.0" y="41.0" class="small" text-anchor="middle">Terraform</text>
+<rect x="1.0" y="93.0" width="312.0" height="56.0" rx="6.0" fill="#28313C" stroke="#7A8CA1"/>
+<text x="157.0" y="117.0" class="tight" text-anchor="middle">GitHub Actions</text>
+<text x="157.0" y="133.0" class="small" text-anchor="middle">custom actions</text>
+<rect x="319.0" y="93.0" width="100.0" height="56.0" rx="6.0" fill="#28313C" stroke="#7A8CA1"/>
+<text x="369.0" y="110.0" class="tight" text-anchor="middle">Atlantis</text>
+<text x="369.0" y="126.0" class="small" text-anchor="middle">plan, apply</text>
+<text x="369.0" y="140.0" class="small" text-anchor="middle">on the PR</text>
+<rect x="1.0" y="185.0" width="206.0" height="56.0" rx="6.0" fill="#28313C" stroke="#7A8CA1"/>
+<text x="104.0" y="209.0" class="tight" text-anchor="middle">Argo CD</text>
+<text x="104.0" y="225.0" class="small" text-anchor="middle">Helm, GitOps sync</text>
+<rect x="1.0" y="277.0" width="100.0" height="56.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="51.0" y="301.0" class="tight" text-anchor="middle">GKE</text>
+<text x="51.0" y="317.0" class="small" text-anchor="middle">microservices</text>
+<rect x="107.0" y="277.0" width="100.0" height="56.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="157.0" y="294.0" class="tight" text-anchor="middle">Data services</text>
+<text x="157.0" y="310.0" class="small" text-anchor="middle">SQL, Redis,</text>
+<text x="157.0" y="324.0" class="small" text-anchor="middle">queues</text>
+<rect x="213.0" y="277.0" width="100.0" height="56.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="263.0" y="294.0" class="tight" text-anchor="middle">Cloud CDN</text>
+<text x="263.0" y="310.0" class="small" text-anchor="middle">bucket,</text>
+<text x="263.0" y="324.0" class="small" text-anchor="middle">balancer</text>
+<rect x="319.0" y="277.0" width="100.0" height="56.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="369.0" y="294.0" class="tight" text-anchor="middle">Landing zone</text>
+<text x="369.0" y="310.0" class="small" text-anchor="middle">projects,</text>
+<text x="369.0" y="324.0" class="small" text-anchor="middle">VPC, DNS</text>
+<rect x="1.0" y="356.0" width="418.0" height="62.0" rx="6.0" fill="none" stroke="#465262"/>
+<text x="210.0" y="382.0" class="label" text-anchor="middle">Watched end to end</text>
+<text x="210.0" y="402.0" class="small" text-anchor="middle">OpenTelemetry, Google Cloud Observability, Sentry</text>
+</svg>
